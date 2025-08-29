@@ -1,0 +1,28 @@
+package Exception_Basic_Rules;
+
+import java.io.FileNotFoundException;
+import java.io.IOException;
+
+class Base
+{
+	public void show() throws FileNotFoundException 
+	{
+		System.out.println("Super class method ");
+	}
+}
+class Derived extends Base
+{
+	public void show() throws FileNotFoundException   //error
+	{
+		System.out.println("Sub class method ");
+	}
+}
+
+public class MethodOverridingWithThrows 
+{
+	public static void main(String[] args) 
+	{
+	  System.out.println("Overridden method may or may not throw checked exception but if it is throwing then must be same or sub class");	
+	}
+
+}
